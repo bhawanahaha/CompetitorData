@@ -1,0 +1,11 @@
+
+CREATE TABLE Questions (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    question VARCHAR(255) NOT NULL,
+    optionA VARCHAR(255) NOT NULL,
+    optionB VARCHAR(255) NOT NULL,
+    optionC VARCHAR(255) NOT NULL,
+    optionD VARCHAR(255) NOT NULL,
+    correctAnswer VARCHAR(255) NOT NULL,
+    level VARCHAR(50) NOT NULL  
+);

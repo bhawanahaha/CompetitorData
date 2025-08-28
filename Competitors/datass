@@ -1,0 +1,4 @@
+CREATE TABLE Scores (
+    username VARCHAR(100),
+    score INT
+);

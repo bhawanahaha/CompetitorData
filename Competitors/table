@@ -1,0 +1,12 @@
+CREATE TABLE competitors (
+    competitorId INT AUTO_INCREMENT PRIMARY KEY,  
+    firstName VARCHAR(50),                        
+    lastName VARCHAR(50),                         
+    level VARCHAR(20),                            
+    s1 INT,                                       
+    s2 INT,                                       
+    s3 INT,                                       
+    s4 INT,                                       
+    s5 INT,                                       
+    averageScore DOUBLE                           
+);
